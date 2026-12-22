@@ -8,8 +8,8 @@ module.exports = {
     content_script: path.join(__dirname, srcDir + "content_script.ts"),
   },
   output: {
-    path: path.join(__dirname, "../dist/js"),
-    filename: "[name].js",
+    path: path.join(__dirname, "../dist"),
+    filename: "js/[name].js",
   },
   module: {
     rules: [
@@ -24,9 +24,8 @@ module.exports = {
     extensions: [".ts", ".tsx", ".js"],
   },
   plugins: [
-    // exclude locale files in moment
     new CopyPlugin({
-      patterns: [{ from: ".", to: "../", context: "public" }],
+      patterns: [{ from: ".", to: ".", context: "public" }],
       options: {},
     }),
   ],
