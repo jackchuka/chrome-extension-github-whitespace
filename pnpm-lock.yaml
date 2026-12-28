@@ -12,7 +12,7 @@ dependencies:
 devDependencies:
   copy-webpack-plugin:
     specifier: ^14.0.0
-    version: 14.0.0(webpack@5.114.1)
+    version: 14.0.0(webpack@5.114.4)
   oxfmt:
     specifier: ^0.83.0
     version: 0.83.0
@@ -27,16 +27,16 @@ devDependencies:
     version: 6.1.5
   ts-loader:
     specifier: ^9.6.2
-    version: 9.6.2(typescript@6.0.3)(webpack@5.114.1)
+    version: 9.6.2(typescript@6.0.3)(webpack@5.114.4)
   typescript:
     specifier: ^6.0.3
     version: 6.0.3
   webpack:
-    specifier: ^5.114.1
-    version: 5.114.1(webpack-cli@7.3.3)
+    specifier: ^5.114.4
+    version: 5.114.4(webpack-cli@7.3.3)
   webpack-cli:
     specifier: ^7.3.3
-    version: 7.3.3(webpack@5.114.1)
+    version: 7.3.3(webpack@5.114.4)
   webpack-merge:
     specifier: ^6.0.1
     version: 6.0.1
@@ -617,7 +617,7 @@ packages:
       ajv: 8.18.0
     dev: true
 
-  /ajv-formats@3.0.1(ajv@8.20.0):
+  /ajv-formats@3.0.1(ajv@8.21.0):
     resolution: {integrity: sha512-8iUql50EUR+uUcdRQ3HDqa6EVyo3docL8g5WJ3FNcWmu62IbkGUue/pEyLBW8VGKKucTPgqeks4fIU1DA4yowQ==}
     peerDependencies:
       ajv: ^8.0.0
@@ -625,7 +625,7 @@ packages:
       ajv:
         optional: true
     dependencies:
-      ajv: 8.20.0
+      ajv: 8.21.0
     dev: true
 
   /ajv-keywords@5.1.0(ajv@8.18.0):
@@ -637,13 +637,13 @@ packages:
       fast-deep-equal: 3.1.3
     dev: true
 
-  /ajv-keywords@5.1.0(ajv@8.20.0):
-    resolution: {integrity: sha512-YCS/JNFAUyr5vAuhk1DWm1CBxRHW9LbJ2ozWeemrIqpbsqKjHVxYPyi5GC0rjZIT5JxJ3virVTS8wk4i/Z+krw==}
+  /ajv-keywords@5.2.0(ajv@8.21.0):
+    resolution: {integrity: sha512-dfljBsGviY8smyQhnwG2g+uvBUKffen07BOEnNG9LC4SbhmTphazg/7Yyrxc87Mm8OzwYWr8uRmJwUX2WgNp9Q==}
     peerDependencies:
       ajv: ^8.8.2
     dependencies:
-      ajv: 8.20.0
-      fast-deep-equal: 3.1.3
+      ajv: 8.21.0
+      fast-deep-equal: 3.1.5
     dev: true
 
   /ajv@8.18.0:
@@ -655,10 +655,10 @@ packages:
       require-from-string: 2.0.2
     dev: true
 
-  /ajv@8.20.0:
-    resolution: {integrity: sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==}
+  /ajv@8.21.0:
+    resolution: {integrity: sha512-Eyl0v5TPG03C86vR1zCZ0FWzVkgnLBKhjRcw9UgatB4nKgQtjdyJkfz2ZZtELcr8Mi/8hYgaHs8dDN5vRkwgTA==}
     dependencies:
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
       fast-uri: 3.1.9
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
@@ -696,9 +696,9 @@ packages:
     dependencies:
       baseline-browser-mapping: 2.11.46
       caniuse-lite: 1.0.30001835
-      electron-to-chromium: 1.5.514
-      node-releases: 2.0.70
-      update-browserslist-db: 1.4.0(browserslist@4.30.0)
+      electron-to-chromium: 1.5.515
+      node-releases: 2.0.71
+      update-browserslist-db: 1.4.1(browserslist@4.30.0)
     dev: true
 
   /buffer-from@1.1.2:
@@ -751,7 +751,7 @@ packages:
     resolution: {integrity: sha512-GpVkmM8vF2vQUkj2LvZmD35JxeJOLCwJ9cUkugyk2nuhbv3+mJvpLYYt+0+USMxE+oj+ey/lJEnhZw75x/OMcQ==}
     dev: true
 
-  /copy-webpack-plugin@14.0.0(webpack@5.114.1):
+  /copy-webpack-plugin@14.0.0(webpack@5.114.4):
     resolution: {integrity: sha512-3JLW90aBGeaTLpM7mYQKpnVdgsUZRExY55giiZgLuX/xTQRUs1dOCwbBnWnvY6Q6rfZoXMNwzOQJCSZPppfqXA==}
     engines: {node: '>= 20.9.0'}
     peerDependencies:
@@ -762,11 +762,11 @@ packages:
       schema-utils: 4.3.3
       serialize-javascript: 7.0.5
       tinyglobby: 0.2.15
-      webpack: 5.114.1(webpack-cli@7.3.3)
+      webpack: 5.114.4(webpack-cli@7.3.3)
     dev: true
 
-  /electron-to-chromium@1.5.514:
-    resolution: {integrity: sha512-RXFaN3odEsS5dAlmZ2k3HJ506RnVpTNBDobgViNgEQ5oz2OFAgOvB1DNgbdz/uff65MD5ngGKF8s3m3anj9uSw==}
+  /electron-to-chromium@1.5.515:
+    resolution: {integrity: sha512-WF3ablRiaduQgpJUG2CaaZE/mE9KoJJoe7vbcZ8SgxD1eo3iSEANlgo7UOl34qFxhsFjxq+/9AISR3ySEnrdqw==}
     dev: true
 
   /enhanced-resolve@5.27.3:
@@ -800,6 +800,10 @@ packages:
 
   /fast-deep-equal@3.1.3:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
+    dev: true
+
+  /fast-deep-equal@3.1.5:
+    resolution: {integrity: sha512-FtbypQDYF6ec2oKHa0VSv9i/6OLyorn5YhL0q72e4VVu8Inec6UaCbRBhvEVluXXr6JO3Y/612ajh9VnS1N2wQ==}
     dev: true
 
   /fast-uri@3.1.2:
@@ -915,8 +919,8 @@ packages:
       brace-expansion: 5.1.6
     dev: true
 
-  /minimizer-webpack-plugin@5.16.2(webpack@5.114.1):
-    resolution: {integrity: sha512-qmfj7mgZ5d70MBx5pzX9kFuOo2CKJl5Vsg+deZsVWtnAhNcxCEjhfVIDJlyNotDOcxFVdgaHjhAvjDG1/TuHSQ==}
+  /minimizer-webpack-plugin@5.16.3(webpack@5.114.4):
+    resolution: {integrity: sha512-zNLr2mFgEdxh82a73iYXiTWcEPAJwUwDxcwVIjOchnVeqmD+MGaLTrdNfVAZp3+I5j0GGFMV0kGcZ5T5W3kk8A==}
     engines: {node: '>= 10.13.0'}
     peerDependencies:
       '@minify-html/node': '*'
@@ -971,13 +975,13 @@ packages:
         optional: true
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.7(webpack@5.114.1)
+      schema-utils: 4.8.8(webpack@5.114.4)
       terser: 5.51.4
-      webpack: 5.114.1(webpack-cli@7.3.3)
+      webpack: 5.114.4(webpack-cli@7.3.3)
     dev: true
 
-  /node-releases@2.0.70:
-    resolution: {integrity: sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==}
+  /node-releases@2.0.71:
+    resolution: {integrity: sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==}
     engines: {node: '>=18'}
     dev: true
 
@@ -1120,8 +1124,8 @@ packages:
       ajv-keywords: 5.1.0(ajv@8.18.0)
     dev: true
 
-  /schema-utils@4.8.7(webpack@5.114.1):
-    resolution: {integrity: sha512-TL0+BLZQMYoG5cSl7jn7SnQKYXMZPrffVBvvQHI47awo/mYo708xdEepGvK6LZ+Y1in9lo7EfcrO7R//OQifZQ==}
+  /schema-utils@4.8.8(webpack@5.114.4):
+    resolution: {integrity: sha512-wwFYd8/1KlKvV3MV5zGIr0EjWXyex+2OMrtQSDmhtQDLOYeTpW03esDLL5gYpkSeu8umKhz/0yn5XeO5LHV60g==}
     engines: {node: '>= 10.13.0'}
     hasBin: true
     peerDependencies:
@@ -1131,10 +1135,10 @@ packages:
         optional: true
     dependencies:
       '@types/json-schema': 7.0.15
-      ajv: 8.20.0
-      ajv-formats: 3.0.1(ajv@8.20.0)
-      ajv-keywords: 5.1.0(ajv@8.20.0)
-      webpack: 5.114.1(webpack-cli@7.3.3)
+      ajv: 8.21.0
+      ajv-formats: 3.0.1(ajv@8.21.0)
+      ajv-keywords: 5.2.0(ajv@8.21.0)
+      webpack: 5.114.4(webpack-cli@7.3.3)
     dev: true
 
   /serialize-javascript@7.0.5:
@@ -1209,7 +1213,7 @@ packages:
     engines: {node: ^20.0.0 || >=22.0.0}
     dev: true
 
-  /ts-loader@9.6.2(typescript@6.0.3)(webpack@5.114.1):
+  /ts-loader@9.6.2(typescript@6.0.3)(webpack@5.114.4):
     resolution: {integrity: sha512-R4iuczmtgxvtuI556s+hTZ6/7Ee03VCAk/l/M8LY1OAsUgB7YydsCxkgq9D9pKRaD7GJqUi2u8fp9zZP/ufjKA==}
     engines: {node: '>=12.0.0'}
     peerDependencies:
@@ -1224,7 +1228,7 @@ packages:
       picomatch: 4.0.4
       source-map: 0.7.6
       typescript: 6.0.3
-      webpack: 5.114.1(webpack-cli@7.3.3)
+      webpack: 5.114.4(webpack-cli@7.3.3)
     dev: true
 
   /typescript@6.0.3:
@@ -1237,8 +1241,8 @@ packages:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
     dev: true
 
-  /update-browserslist-db@1.4.0(browserslist@4.30.0):
-    resolution: {integrity: sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==}
+  /update-browserslist-db@1.4.1(browserslist@4.30.0):
+    resolution: {integrity: sha512-6wmRjs6dnDMdO/Lez70VsBVHFnnKnhH2klppmVds65i3Pf4U93jaxLp789FgG0lJcAdED7bvxPSK5HFDvbMlzQ==}
     hasBin: true
     peerDependencies:
       browserslist: '>= 4.21.0'
@@ -1322,7 +1326,7 @@ packages:
       webext-polyfill-kinda: 1.0.2
     dev: false
 
-  /webpack-cli@7.3.3(webpack@5.114.1):
+  /webpack-cli@7.3.3(webpack@5.114.4):
     resolution: {integrity: sha512-oAceugsrptqM8+nPAfIh0MNBAbdm16PnH/+cOoLn1i9LZZU7jztYiqpcQm+ixlM/8lNCNtUPRdg9hYgLdwklsw==}
     engines: {node: '>=20.9.0'}
     hasBin: true
@@ -1353,7 +1357,7 @@ packages:
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.114.1(webpack-cli@7.3.3)
+      webpack: 5.114.4(webpack-cli@7.3.3)
       webpack-merge: 6.0.1
     dev: true
 
@@ -1371,8 +1375,8 @@ packages:
     engines: {node: '>=10.13.0'}
     dev: true
 
-  /webpack@5.114.1(webpack-cli@7.3.3):
-    resolution: {integrity: sha512-4Qn2TjFK4qojchebykPuxbCMuivN1Ohzr7TtjfsnAsILgHoLBEhEXySI5TaHItJwJMpeyzXcMr889+tRVl5TSg==}
+  /webpack@5.114.4(webpack-cli@7.3.3):
+    resolution: {integrity: sha512-GxrIRtYblZdYnP29h0N/WMG10+2E4vqrsEJV60VPKFitXF4xfUlFF4I9KZviOe1YzNHrIME4Q2N8tIfcCAWw4g==}
     engines: {node: '>=10.13.0'}
     hasBin: true
     peerDependencies:
@@ -1392,11 +1396,11 @@ packages:
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.2(webpack@5.114.1)
-      schema-utils: 4.8.7(webpack@5.114.1)
+      minimizer-webpack-plugin: 5.16.3(webpack@5.114.4)
+      schema-utils: 4.8.8(webpack@5.114.4)
       tapable: 2.3.6
       watchpack: 2.8.1
-      webpack-cli: 7.3.3(webpack@5.114.1)
+      webpack-cli: 7.3.3(webpack@5.114.4)
       webpack-sources: 3.8.1
     transitivePeerDependencies:
       - '@minify-html/node'
